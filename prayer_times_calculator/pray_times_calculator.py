@@ -163,11 +163,11 @@ class PrayerTimesCalculator:
             "method": self._calculation_method,
             "iso8601": self.iso8601,
         }
-        if self._school:
+        if self._school is not None:
             params["school"] = self._school
-        if self._midnight_mode:
+        if self._midnight_mode is not None:
             params["midnightMode"] = self._midnight_mode
-        if self._lat_adj_method:
+        if self._lat_adj_method is not None:
             params["latitudeAdjustmentMethod"] = self._lat_adj_method
         if self._tune:
             params["tune"] = self._tune
